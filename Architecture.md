@@ -1,2 +1,2 @@
 # Overview
-![](https://docs.google.com/drawings/d/18Qk3BF0G4DbSNtE9bj9pAIQNHO8NgW-lohi8Oxc_vb8/pub?w=1440&h=1080)
+![](https://docs.google.com/drawings/d/1kkxuL8fBd8irYnq3kxayBr8pAT9YSmKvLW-2KRIcpnk/pub?w=1440&h=1080)
